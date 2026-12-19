@@ -2,6 +2,10 @@
 
 Version 2.1 — an independent Streamlit portfolio project for comparing two datasets and reviewing potential record matches.
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://intelligent-data-matching.streamlit.app)
+
+Explore the live application using fictional sample datasets. No local installation is required.
+
 ## Run locally
 
 Use Python 3.12 or a compatible environment:
@@ -32,10 +36,10 @@ All results preserve source columns and provide the review reason. Overlapping o
 - `app.py`: Streamlit UI, file import/export, column mapping and configurable rules.
 - `matcher.py`: independent matching and duplicate-checking engine.
 - `reporting.py`: collision-safe output columns, CSV safety, formatted Excel reporting.
+- `benchmark.py`: reproducible synthetic performance and validation benchmarks.
 - `tests/`: automated tests for matching, duplicate indicators and reporting.
 - `.streamlit/config.toml`: coordinated light dashboard theme.
 - `sample_data/`: synthetic input and reference CSV files.
-
 
 ## Performance & Validation
 
@@ -59,7 +63,7 @@ The Intelligent Data Matching Tool has been evaluated using reproducible synthet
 
 - Processed one million possible record comparisons in approximately five seconds.
 - Evaluated 1,600 input records across three synthetic benchmark runs.
-- Completed over 1.26 million possible record comparisons.
+- Completed 1.26 million possible record comparisons.
 - Achieved 94.51% combined candidate precision.
 - Successfully retrieved all 1,360 known reference matches.
 - Correctly classified all 720 confirmed matches.
@@ -87,15 +91,19 @@ The project includes 17 automated tests covering:
 
 Run the automated tests:
 
-    python -m pytest -v
+```bash
+python -m pytest -v
+```
 
 ### Reproduce the Benchmarks
 
 The included benchmarking script generates synthetic datasets with known reference matches.
 
-    python benchmark.py --size 100
-    python benchmark.py --size 500
-    python benchmark.py --size 1000
+```bash
+python benchmark.py --size 100
+python benchmark.py --size 500
+python benchmark.py --size 1000
+```
 
 ## Future Development
 
@@ -104,11 +112,19 @@ The included benchmarking script generates synthetic datasets with known referen
 - Parallel processing
 - Extended matching criteria
 - Enhanced review workflows
-- Public interactive demonstration
 
+## Scope and Privacy
 
-## Scope and privacy
+This prototype compares every input/reference pair and restricts runs to 1 million comparisons. It is not a production identity-resolution system.
 
-This prototype compares every input/reference pair and restricts runs to 1 million comparisons. It is not a production identity-resolution system. No sensitive or employer-owned data, internal system connections or confidential source code should be published or uploaded into a public demonstration. Review all matches before using results. Dates are parsed as ISO or the selected DMY/MDY order. Use dates with four-digit years.
+Use only fictional or synthetic data when interacting with the public demonstration. No sensitive or employer-owned data, internal system connections or confidential source code should be published or uploaded.
 
-Developed by Kashinde Mohamedi Hassani.
+Review all matches before using results. Dates are parsed as ISO or the selected DMY/MDY order. Use dates with four-digit years.
+
+---
+
+**Developed by Kashinde Mohamedi Hassani**
+
+Data Analytics | Business Intelligence | Digital Solutions
+
+[GitHub Profile](https://github.com/kashindemohamed-bit) | [LinkedIn](https://www.linkedin.com/in/kashinde-mohamedi-32539a84/)
