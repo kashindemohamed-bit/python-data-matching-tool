@@ -1,0 +1,15 @@
+Full Name,DOB,Test Case
+Alex Sample,1990-01-01,Exact
+Jordan Example,1992-05-10,Exact
+Taylor Demoo,1988-03-20,Spelling variant
+Morgan Test,1984-06-27,Near DOB
+Casey Sample,2018-08-12,Same name different DOB
+Riley Example,1994-01-01,Exact
+Demo Jamie,1989-02-28,Reordered
+Chharlie Test,1954-12-31,Spelling variant
+Robin Sample,1964-01-05,DOB outside tolerance
+Alex Sample,1990-01-01,Repeated input
+Jordan Example,,Missing DOB
+Taylor Demo,not-a-date,Invalid DOB
+Zyx Qwv,1977-07-07,Unrelated
+,1990-01-01,Missing name
